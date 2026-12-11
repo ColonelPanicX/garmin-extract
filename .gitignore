@@ -69,3 +69,12 @@ htmlcov/
 dist/
 build/
 *.egg-info/
+
+# Agent instruction files (AGENTS.md standard, 10.23.2026) — never committed
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.collab/
+.claude/
+.codex/
+.gemini/
